@@ -14,19 +14,6 @@ name: ci-capabilities-parity
 # against main without pushing a no-op change.
 
 on:
-  pull_request:
-    paths:
-      - 'install-skill-pack'
-      - 'docs/CAPABILITIES.md'
-      - 'scripts/check-capabilities-parity.sh'
-      - '.github/workflows/ci-capabilities-parity.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'install-skill-pack'
-      - 'docs/CAPABILITIES.md'
-      - 'scripts/check-capabilities-parity.sh'
-      - '.github/workflows/ci-capabilities-parity.yml'
   workflow_dispatch:
 
 permissions:

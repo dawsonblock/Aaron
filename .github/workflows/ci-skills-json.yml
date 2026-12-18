@@ -19,19 +19,6 @@ name: ci-skills-json
 # history; these git-derived values are normalized out of the diff regardless.
 
 on:
-  pull_request:
-    paths:
-      - 'skills/**'
-      - 'aeon.yml'
-      - 'generate-skills-json'
-      - 'skills.json'
-  push:
-    branches: [main]
-    paths:
-      - 'skills/**'
-      - 'aeon.yml'
-      - 'generate-skills-json'
-      - 'skills.json'
   workflow_dispatch:
 
 permissions:

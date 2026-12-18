@@ -50,9 +50,6 @@ on:
         description: 'Chain context file path'
         required: false
         type: string
-  issues:
-    types: [labeled]
-
 permissions:
   contents: write
   pull-requests: write
